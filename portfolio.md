@@ -54,7 +54,7 @@ Go [home](https://nayp3.github.io)
 
 <div class="portfolio-grid">
   <a href="/projects/project1" class="portfolio-item">
-    <img src="/assets/img/project1.jpg" alt="Project 1">
+    <img src="/assets/img/project1.png" alt="Project 1">
     <div class="portfolio-caption">
       <h3>Project 1</h3>
     </div>
