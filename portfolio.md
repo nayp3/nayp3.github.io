@@ -52,13 +52,31 @@ Go [home](https://nayp3.github.io)
 
 ## Portfolio
 
-<div class="portfolio-grid">
+<! -- <div class="portfolio-grid">
   <a href="/projects/project1" class="portfolio-item">
     <img src="/assets/img/project1.png" alt="Project 1">
     <div class="portfolio-caption">
       <h3>Project 1</h3>
     </div>
+  </a> -->
+
+<div class="portfolio-grid">
+  <a href="/projects/project1" class="portfolio-item">
+    <img src="/assets/img/project1.png" alt="Project 1" class="project1-image">
+    <div class="portfolio-caption">
+      <h3>Project 1</h3>
+    </div>
   </a>
+</div>
+
+<style>
+.project1-image {
+    width: 80%;
+    height: auto;
+    object-fit: contain;
+}
+</style>
+
 
   <a href="/projects/project2" class="portfolio-item">
     <img src="/assets/img/project2.png" alt="Project 2">
