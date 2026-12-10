@@ -5,4 +5,5 @@ title: DataThon
 
 # DataThon
 
-Here is a detailed description of my second awesome project. 
+
+<!--https://stat.illinois.edu/datathon --> 
