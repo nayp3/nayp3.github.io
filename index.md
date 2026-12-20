@@ -11,10 +11,7 @@ layout: default
 
 <div style="margin-bottom: 20px;"></div>
 
-<!--I like being surrounded by chickens on a farm <br>
-I like that feeling of being on the Manhattan bridge, at night, and *Empire State of Mind* comes on <br>
-I like being a little lost in the woods, but not too much <br>
-I like -->
+<!-- Comment syntax -->
 My primary professional interest is to use data to uncover patterns humans can't see. I am interested in projects that advance human understanding & contribute to a greater good.
 
 <!--
