@@ -16,7 +16,7 @@ AI Safety & Strategy - Data for Good - Data for institutional decision-making - 
 <div style="margin-bottom: 30px;"></div>
 
 ### Professional Summary
-*Strategic leader in Analytics, with 5+ years of professional experience in data-informed decision-making and process improvement. Advanced technical training in statistics and data science. Extensive work in data integrity, analysis and visualization. Highly collaborative, relationship-centered, with a strong sense of personal responsibility and integrity.*
+*Strategic leader in Data Analytics and Policy Compliance, with 5+ years of professional experience in data-informed decision-making and process improvement. Advanced technical training in policy evaluation, statistics, and data science. Extensive work in data integrity, analysis and visualization. Highly collaborative, relationship-centered, with a strong sense of personal responsibility and integrity.*
 
 <div style="margin-bottom: 30px;"></div>
 
@@ -28,11 +28,11 @@ AI Safety & Strategy - Data for Good - Data for institutional decision-making - 
 
 **Indiana University** - Director of Data & Hiring Compliance (Promotion) - Oct 2022-Dec 2023 <br />
 **Indiana University Indianapolis** - Data & Compliance Specialist - Aug 2018-Sept 2022
-- Designed and managed large-scale, high-risk analytics projects end-to-end for institutional decision-making and program evaluation. Integrated diverse data sources with various methodological challenges
+- Designed and managed large-scale, high-risk analytics projects end-to-end for institutional decision-making, federal compliance, and program evaluation. Integrated diverse data sources with various methodological challenges
 - Created visualizations, white papers, and reports advising leadership  with and without accompanying live presentations
 - Managed campus exit survey given to all exiting employees. Increased response rate by 29% and built dashboards for analysis
 - Bridged the technical gap between front-line staff and IT teams — translating business needs into technical questions and translating technical documentation and code into usable processes for end users
-- Invited to present at a national HR conference on our work embedding data analytics in strategic decision-making
+- Invited to present at a national conference on our work embedding data analytics in strategic decision-making
 
 <div style="margin-bottom: 30px;"></div>
 
