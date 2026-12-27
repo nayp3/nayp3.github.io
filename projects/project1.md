@@ -17,5 +17,6 @@ My Master's [thesis](https://ir.library.illinoisstate.edu/etd/593/) considered l
 
 
 **Citation**
+
 Petrucelli, Nay, "A Quantitative Analysis of Sex Trafficking Law on the Decriminalization of Youth Involved in Commercialized Sex" (2016). Theses and Dissertations. 593.
 http://doi.org/10.30707/ETD2016.Petrucelli.N
